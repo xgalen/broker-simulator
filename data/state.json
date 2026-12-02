@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-01T22:00:00.000Z",
-  "eventCount": 277,
+  "asOf": "2026-12-02T00:30:00.000Z",
+  "eventCount": 280,
   "portfolios": [
     {
       "portfolio": "dca",
@@ -45,7 +45,7 @@
         "ordersFilled": 3,
         "ordersRejected": 0,
         "holds": 28,
-        "skips": 22,
+        "skips": 23,
         "deposits": 4,
         "splits": 0,
         "dividends": 0
@@ -137,7 +137,7 @@
         "ordersFilled": 3,
         "ordersRejected": 1,
         "holds": 28,
-        "skips": 22,
+        "skips": 23,
         "deposits": 4,
         "splits": 0,
         "dividends": 1
@@ -195,7 +195,7 @@
         "ordersFilled": 0,
         "ordersRejected": 0,
         "holds": 32,
-        "skips": 22,
+        "skips": 23,
         "deposits": 4,
         "splits": 0,
         "dividends": 0
