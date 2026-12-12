@@ -306,3 +306,6 @@
 {"id":"2026-12-11/dca/skp/1","portfolio":"dca","reason":"data_fetch_failed","ts":"2026-12-11T00:30:00.000Z","type":"SKIPPED"}
 {"id":"2026-12-11/random/skp/1","portfolio":"random","reason":"data_fetch_failed","ts":"2026-12-11T00:30:00.000Z","type":"SKIPPED"}
 {"id":"2026-12-11/value/skp/1","portfolio":"value","reason":"data_fetch_failed","ts":"2026-12-11T00:30:00.000Z","type":"SKIPPED"}
+{"id":"2026-12-12/dca/skp/1","portfolio":"dca","reason":"data_fetch_failed","ts":"2026-12-12T00:30:00.000Z","type":"SKIPPED"}
+{"id":"2026-12-12/random/skp/1","portfolio":"random","reason":"data_fetch_failed","ts":"2026-12-12T00:30:00.000Z","type":"SKIPPED"}
+{"id":"2026-12-12/value/skp/1","portfolio":"value","reason":"data_fetch_failed","ts":"2026-12-12T00:30:00.000Z","type":"SKIPPED"}
