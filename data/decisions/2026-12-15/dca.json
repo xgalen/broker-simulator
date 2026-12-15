@@ -1,0 +1,20 @@
+{
+  "action": "hold",
+  "briefHash": "sha256:d86c7cd95f8c96f47fe1e0a915c16e0a8604708b2346fb7331595ef1cbbe2b6a",
+  "confidence": 5,
+  "date": "2026-12-15",
+  "decidedAt": "2026-12-15T15:03:06.825Z",
+  "decisionId": "2026-12-15/dca/dec",
+  "kind": "control",
+  "meta": {
+    "availableCashEur": 0.01,
+    "depositedTodayEur": 0,
+    "portfolioValueEur": 237.94,
+    "tradesThisMonth": 1
+  },
+  "orders": [],
+  "portfolio": "dca",
+  "rationale": "dca holds by construction: 2026-12-15 is not a contribution session. Never sells.",
+  "schemaVersion": 1,
+  "sourcesUsed": []
+}
