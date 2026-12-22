@@ -1,0 +1,20 @@
+{
+  "action": "hold",
+  "briefHash": "sha256:861ccd928c47eb74d2d062022400836554197cbbc9c3c4478d251203f960dc95",
+  "confidence": 3,
+  "date": "2026-12-21",
+  "decidedAt": "2026-12-22T02:18:41.091Z",
+  "decisionId": "2026-12-21/random/dec",
+  "kind": "control",
+  "meta": {
+    "availableCashEur": 50.09,
+    "depositedTodayEur": 0,
+    "portfolioValueEur": 225.94,
+    "tradesThisMonth": 0
+  },
+  "orders": [],
+  "portfolio": "random",
+  "rationale": "random holds by construction: 2026-12-21 is not a contribution session. It buys once a month and never sells.",
+  "schemaVersion": 1,
+  "sourcesUsed": []
+}
